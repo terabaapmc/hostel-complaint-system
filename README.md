@@ -4,6 +4,7 @@
 **USN:** `1TD25CS192`  
 **Course:** Skill Lab – AI Assisted Software Development (`1BCSK307`)  
 **Institution:** BMS Institute of Technology and Management, Bengaluru  
+**GitHub Repository:** https://github.com/terabaapmc/hostel-complaint-system
 
 ## Features
 1. **Add Complaint** with Student Name, Room No, Category, and Description.
@@ -24,11 +25,11 @@
 
 ```bash
 # 1. Create and activate virtual environment
-python -m venv venv
-# Windows:
-venv\Scripts\activate
+python -m venv .venv
+# Windows PowerShell:
+.\.venv\Scripts\Activate.ps1
 # macOS / Linux:
-source venv/bin/activate
+source .venv/bin/activate
 
 # 2. Install dependencies
 pip install -r requirements.txt
